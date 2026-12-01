@@ -19,4 +19,7 @@ Brewfile
 .config/kitty
 Library
 .local/bin/macos-defaults
+# gpg-agent.conf names pinentry-mac, which leaves gpg without a pinentry
+# anywhere else.
+.gnupg
 {{- end }}

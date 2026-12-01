@@ -4,6 +4,10 @@ Configuration and provisioning for my macOS machines, managed with
 [chezmoi](https://chezmoi.io). This repo owns the whole lifecycle: a fresh
 machine bootstraps from it, and an existing machine reconciles against it.
 
+The dotfiles also apply on Linux, where the system installs the packages
+(chezmoi, zsh, fzf, mcfly, gh, ...) instead of Homebrew; the macOS-only paths
+and setup scripts are skipped there.
+
 ## Bootstrap a fresh machine
 
 ```shell
